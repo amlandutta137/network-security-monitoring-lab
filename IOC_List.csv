@@ -1,0 +1,8 @@
+type,value,context,confidence,action
+ip_internal,192.168.10.137,PC-37 compromised host,high,isolate
+ip_external,203.0.113.77,C2 server TCP 4444 (180 beacons),high,block
+ip_external,198.51.100.23,Exfiltration destination TCP 443 (1.73 GB),high,block
+domain,update-checker.badcdn.invalid,C2 domain (40 queries),high,sinkhole
+domain_pattern,*.badcdn.invalid,Random subdomains TXT NXDOMAIN (40 queries),high,block
+account,administrator@FS-01,Credential compromised after 87 failed logins,high,disable and reset
+port,4444/tcp,Non-standard C2 port,medium,block outbound
